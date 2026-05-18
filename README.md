@@ -1,3 +1,4 @@
+<img width="1402" height="1122" alt="ChatGPT Image May 18, 2026, 01_25_10 PM" src="https://github.com/user-attachments/assets/887e8226-0555-4d50-aa10-c36fed7afc02" />
 # two-sum-using-hashmap_
 Java implementation of the Two Sum problem using HashMap for optimized lookup and fast performance.
 
